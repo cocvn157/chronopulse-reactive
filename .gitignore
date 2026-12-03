@@ -1,0 +1,18 @@
+# Dependencies & Build
+node_modules/
+dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Demo Artifacts (stored on orphan media branch, not main)
+demo/*.mp4
+demo/_raw_video/
+demo/*.webm
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
